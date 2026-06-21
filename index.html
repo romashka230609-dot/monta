@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MONTA STREETWEAR — премиальный бренд уличной одежды. Не следуй трендам. Создавай их. Официальный интернет-магазин." />
+  <meta name="keywords" content="streetwear, уличная одежда, худи, джоггеры, MONTA, мода, молодёжная одежда" />
+  <meta property="og:title" content="MONTA STREETWEAR — Не следуй трендам. Создавай их." />
+  <meta property="og:description" content="Премиальный бренд уличной одежды, вдохновлённый городской культурой." />
+  <meta property="og:type" content="website" />
+  <title>MONTA STREETWEAR — Не следуй трендам. Создавай их.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Bebas+Neue&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== НАВИГАЦИЯ ===== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">MONTA</a>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#collection" class="nav__link">Коллекция</a></li>
+        <li><a href="#categories" class="nav__link">Категории</a></li>
+        <li><a href="#about" class="nav__link">О нас</a></li>
+        <li><a href="#lookbook" class="nav__link">Лукбук</a></li>
+        <li><a href="#contact" class="nav__link">Контакты</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="nav__cart" aria-label="Корзина">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="nav__cart-count">0</span>
+        </button>
+        <button class="nav__burger" id="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <!-- Градиентный фон с паттерном вместо фото -->
+      <div class="hero__overlay"></div>
+      <div class="hero__noise"></div>
+    </div>
+
+    <div class="hero__content container">
+      <div class="hero__eyebrow">SS 2025 COLLECTION</div>
+      <h1 class="hero__title">
+        <span class="hero__title-line">Не следуй</span>
+        <span class="hero__title-line hero__title-line--accent">трендам.</span>
+        <span class="hero__title-line">Создавай их.</span>
+      </h1>
+      <p class="hero__sub">Городская эстетика без компромиссов.</p>
+      <a href="#collection" class="btn btn--primary hero__cta">
+        Смотреть коллекцию
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+
+    <!-- Декор -->
+    <div class="hero__tag">MONTA © 2025</div>
+  </section>
+
+  <!-- ===== TICKER ===== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>MONTA STREETWEAR</span><span class="ticker__dot">✦</span>
+      <span>NEW COLLECTION SS25</span><span class="ticker__dot">✦</span>
+      <span>FREE SHIPPING FROM 5 000 ₽</span><span class="ticker__dot">✦</span>
+      <span>LIMITED DROPS</span><span class="ticker__dot">✦</span>
+      <span>URBAN CULTURE</span><span class="ticker__dot">✦</span>
+      <span>MONTA STREETWEAR</span><span class="ticker__dot">✦</span>
+      <span>NEW COLLECTION SS25</span><span class="ticker__dot">✦</span>
+      <span>FREE SHIPPING FROM 5 000 ₽</span><span class="ticker__dot">✦</span>
+      <span>LIMITED DROPS</span><span class="ticker__dot">✦</span>
+      <span>URBAN CULTURE</span><span class="ticker__dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===== КОЛЛЕКЦИЯ ===== -->
+  <section class="collection section" id="collection">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">SS 2025</span>
+        <h2 class="section-title">Новая коллекция</h2>
+        <p class="section-desc">Каждая вещь — высказывание. Каждый образ — манифест.</p>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- Карточки товаров -->
+        <article class="product-card reveal" data-delay="0">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img product-card__img--hoodie"></div>
+            <div class="product-card__badge">New</div>
+            <button class="product-card__quick-add">+ В корзину</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Худи</span>
+            <h3 class="product-card__name">Oversize Hoodie "MONTA ARCH"</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">6 490 ₽</span>
+              <div class="product-card__colors">
+                <span class="color-dot" style="background:#1a1a1a" title="Чёрный"></span>
+                <span class="color-dot" style="background:#5a5a5a" title="Графит"></span>
+                <span class="color-dot" style="background:#e8e0d0" title="Беж"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-delay="100">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img product-card__img--tee"></div>
+            <div class="product-card__badge product-card__badge--hot">Hot</div>
+            <button class="product-card__quick-add">+ В корзину</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Футболка</span>
+            <h3 class="product-card__name">Heavy Tee "CITY CODE"</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">3 290 ₽</span>
+              <div class="product-card__colors">
+                <span class="color-dot" style="background:#1a1a1a"></span>
+                <span class="color-dot" style="background:#ffffff; border:1px solid #333"></span>
+                <span class="color-dot" style="background:#c0392b"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-delay="200">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img product-card__img--jogger"></div>
+            <button class="product-card__quick-add">+ В корзину</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Джоггеры</span>
+            <h3 class="product-card__name">Tech Jogger "MONTA RUN"</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">5 790 ₽</span>
+              <div class="product-card__colors">
+                <span class="color-dot" style="background:#1a1a1a"></span>
+                <span class="color-dot" style="background:#2c3e50"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-delay="300">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img product-card__img--jacket"></div>
+            <div class="product-card__badge product-card__badge--ltd">Limited</div>
+            <button class="product-card__quick-add">+ В корзину</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Куртка</span>
+            <h3 class="product-card__name">Shell Jacket "URBAN BLOCK"</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">12 900 ₽</span>
+              <div class="product-card__colors">
+                <span class="color-dot" style="background:#1a1a1a"></span>
+                <span class="color-dot" style="background:#3d3d3d"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-delay="0">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img product-card__img--cap"></div>
+            <button class="product-card__quick-add">+ В корзину</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Кепка</span>
+            <h3 class="product-card__name">6-Panel Cap "MONTA CREST"</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">2 490 ₽</span>
+              <div class="product-card__colors">
+                <span class="color-dot" style="background:#1a1a1a"></span>
+                <span class="color-dot" style="background:#8b6914"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-delay="100">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img product-card__img--sneaker"></div>
+            <div class="product-card__badge product-card__badge--ltd">Limited</div>
+            <button class="product-card__quick-add">+ В корзину</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Кроссовки</span>
+            <h3 class="product-card__name">Chunky Runner "MT-01"</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">14 900 ₽</span>
+              <div class="product-card__colors">
+                <span class="color-dot" style="background:#1a1a1a"></span>
+                <span class="color-dot" style="background:#e8e0d0"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-delay="200">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img product-card__img--hoodie2"></div>
+            <div class="product-card__badge">New</div>
+            <button class="product-card__quick-add">+ В корзину</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Худи</span>
+            <h3 class="product-card__name">Zip Hoodie "BLOCK LETTER"</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">7 290 ₽</span>
+              <div class="product-card__colors">
+                <span class="color-dot" style="background:#1a1a1a"></span>
+                <span class="color-dot" style="background:#4a4a6a"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-delay="300">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img product-card__img--jacket2"></div>
+            <div class="product-card__badge product-card__badge--hot">Hot</div>
+            <button class="product-card__quick-add">+ В корзину</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Куртка</span>
+            <h3 class="product-card__name">Puffer Vest "MONTA QUILTED"</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">9 490 ₽</span>
+              <div class="product-card__colors">
+                <span class="color-dot" style="background:#1a1a1a"></span>
+                <span class="color-dot" style="background:#1a2744"></span>
+                <span class="color-dot" style="background:#4a1a1a"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="collection__cta reveal">
+        <a href="#" class="btn btn--outline">Смотреть все товары</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== КАТЕГОРИИ ===== -->
+  <section class="categories section" id="categories">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Ассортимент</span>
+        <h2 class="section-title">Категории</h2>
+      </div>
+      <div class="categories-grid">
+
+        <a href="#" class="category-card reveal" data-delay="0">
+          <div class="category-card__bg category-card__bg--oversize"></div>
+          <div class="category-card__content">
+            <h3 class="category-card__title">Oversize</h3>
+            <span class="category-card__count">24 товара</span>
+          </div>
+          <div class="category-card__arrow">→</div>
+        </a>
+
+        <a href="#" class="category-card reveal" data-delay="100">
+          <div class="category-card__bg category-card__bg--basic"></div>
+          <div class="category-card__content">
+            <h3 class="category-card__title">Basic</h3>
+            <span class="category-card__count">18 товаров</span>
+          </div>
+          <div class="category-card__arrow">→</div>
+        </a>
+
+        <a href="#" class="category-card reveal" data-delay="200">
+          <div class="category-card__bg category-card__bg--limited"></div>
+          <div class="category-card__content">
+            <h3 class="category-card__title">Limited Edition</h3>
+            <span class="category-card__count">8 товаров</span>
+          </div>
+          <div class="category-card__arrow">→</div>
+        </a>
+
+        <a href="#" class="category-card reveal" data-delay="300">
+          <div class="category-card__bg category-card__bg--accessories"></div>
+          <div class="category-card__content">
+            <h3 class="category-card__title">Accessories</h3>
+            <span class="category-card__count">31 товар</span>
+          </div>
+          <div class="category-card__arrow">→</div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== О БРЕНДЕ ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual reveal">
+          <div class="about__visual-main"></div>
+          <div class="about__visual-accent">
+            <span class="about__visual-year">2021</span>
+            <span class="about__visual-label">Год основания</span>
+          </div>
+        </div>
+
+        <div class="about__text reveal">
+          <span class="section-eyebrow">О бренде</span>
+          <h2 class="section-title">История, которая<br/>началась на улице</h2>
+
+          <div class="about__body">
+            <p>MONTA STREETWEAR появился в 2021 году из простой, но честной идеи: создавать одежду, которую носят не потому что так принято, а потому что это — часть тебя. Основатели бренда — трое друзей из Москвы, выросших на граффити, скейтбординге и независимой музыке. Они видели, как рынок наполнен массовым производством без характера, и решили изменить это.</p>
+
+            <p>Название MONTA — от французского слова <em>montage</em>, что означает «монтаж», «сборка». Именно так рождается каждая коллекция: из фрагментов городской жизни, уличного искусства, субкультур и личных историй. Мы не копируем чужие эстетики — мы создаём свою.</p>
+
+            <h3>Философия</h3>
+            <p>Мы верим, что одежда — это язык. Каждый оверсайз силуэт, каждая деталь, каждый шов — это слово в предложении, которое ты произносишь своим образом. MONTA говорит честно: без пустого пафоса, без навязанных трендов, без компромиссов с качеством.</p>
+
+            <p>Наша философия строится на трёх принципах. <strong>Первый — аутентичность.</strong> Мы черпаем вдохновение из реальных городских пространств: граффити на заброшенных стенах, ночные скейт-парки, концерты в маленьких клубах, рынки и спонтанные встречи. Каждая коллекция — это документальное кино в ткани и силуэте.</p>
+
+            <p><strong>Второй принцип — качество без оговорок.</strong> Мы работаем только с проверенными производствами и используем хлопок плотностью от 320 г/м² для худи и от 200 г/м² для футболок. Наши куртки сшиты из технических тканей с водоотталкивающей пропиткой. Каждая партия проходит многоэтапный контроль: от выбора сырья до упаковки.</p>
+
+            <p><strong>Третий — ограниченность как ценность.</strong> Мы выпускаем лимитированные коллекции, потому что верим: вещи должны быть особенными. Ни одна наша модель не производится в миллионах копий. Это гарантирует, что, надевая MONTA, ты носишь что-то редкое — не потому что дорого, а потому что осознанно.</p>
+
+            <p>За четыре года мы выросли из небольшого онлайн-магазина в полноценный бренд с шоурумом, командой из 20 человек и аудиторией более чем в 10 000 постоянных покупателей. Но мы не изменили главному: каждое решение принимается с вопросом «а хотели бы мы сами это носить?». Если ответ да — идём дальше. Если нет — переделываем.</p>
+
+            <p>MONTA — это не просто одежда. Это сообщество людей, которые отказываются быть безликими. Присоединяйся.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ПРЕИМУЩЕСТВА ===== -->
+  <section class="features section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Почему MONTA</span>
+        <h2 class="section-title">Наши преимущества</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-item reveal" data-delay="0">
+          <div class="feature-item__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M24 4l4.5 9.1 10 1.5-7.2 7 1.7 10L24 27l-9 4.6 1.7-10-7.2-7 10-1.5z"/>
+            </svg>
+          </div>
+          <h3 class="feature-item__title">Премиальные материалы</h3>
+          <p class="feature-item__desc">Хлопок 320 г/м², технические ткани, органические красители. Каждый материал подбирается вручную командой дизайнеров.</p>
+        </div>
+
+        <div class="feature-item reveal" data-delay="100">
+          <div class="feature-item__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="8" y="8" width="32" height="32" rx="2"/><path d="M16 24h16M24 16v16"/>
+            </svg>
+          </div>
+          <h3 class="feature-item__title">Ограниченные коллекции</h3>
+          <p class="feature-item__desc">Каждый дроп — лимитированный тираж. Твоя вещь не будет у каждого второго. Редкость — это наша ценность.</p>
+        </div>
+
+        <div class="feature-item reveal" data-delay="200">
+          <div class="feature-item__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="24" r="16"/><path d="M24 16v8l6 4"/>
+            </svg>
+          </div>
+          <h3 class="feature-item__title">Доставка по всей стране</h3>
+          <p class="feature-item__desc">Отправляем в любой город России за 1–3 дня. Бесплатная доставка от 5 000 ₽. Самовывоз из шоурума в Москве.</p>
+        </div>
+
+        <div class="feature-item reveal" data-delay="300">
+          <div class="feature-item__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M8 20h32M8 28h32M20 8l-8 32M28 8l8 32"/>
+            </svg>
+          </div>
+          <h3 class="feature-item__title">Возврат и обмен</h3>
+          <p class="feature-item__desc">30 дней на возврат без объяснений. Не подошёл размер? Обменяем бесплатно в течение 14 дней с момента получения.</p>
+        </div>
+
+        <div class="feature-item reveal" data-delay="0">
+          <div class="feature-item__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 12h24v24H12zM18 18h12v12H18z"/>
+            </svg>
+          </div>
+          <h3 class="feature-item__title">Контроль качества</h3>
+          <p class="feature-item__desc">Каждое изделие проверяется на 12 параметрах: от стойкости цвета до прочности швов. Гарантия качества — 1 год.</p>
+        </div>
+
+        <div class="feature-item reveal" data-delay="100">
+          <div class="feature-item__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="16" r="8"/><path d="M8 40c0-8.8 7.2-16 16-16s16 7.2 16 16"/>
+            </svg>
+          </div>
+          <h3 class="feature-item__title">Комьюнити бренда</h3>
+          <p class="feature-item__desc">Закрытое сообщество MONTA в Telegram. Ранний доступ к дропам, эксклюзивные коллаборации и офлайн-мероприятия.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ЛУКБУК ===== -->
+  <section class="lookbook section" id="lookbook">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">SS 2025</span>
+        <h2 class="section-title">Лукбук</h2>
+        <p class="section-desc">Образы, рождённые в городе. Снято в Москве, зима 2024.</p>
+      </div>
+    </div>
+
+    <div class="lookbook__grid">
+      <div class="lookbook__item lookbook__item--tall reveal" data-delay="0">
+        <div class="lookbook__img lb-1"></div>
+        <div class="lookbook__hover">
+          <span>Look 01</span>
+        </div>
+      </div>
+      <div class="lookbook__item reveal" data-delay="100">
+        <div class="lookbook__img lb-2"></div>
+        <div class="lookbook__hover"><span>Look 02</span></div>
+      </div>
+      <div class="lookbook__item reveal" data-delay="200">
+        <div class="lookbook__img lb-3"></div>
+        <div class="lookbook__hover"><span>Look 03</span></div>
+      </div>
+      <div class="lookbook__item lookbook__item--wide reveal" data-delay="300">
+        <div class="lookbook__img lb-4"></div>
+        <div class="lookbook__hover"><span>Look 04</span></div>
+      </div>
+      <div class="lookbook__item reveal" data-delay="0">
+        <div class="lookbook__img lb-5"></div>
+        <div class="lookbook__hover"><span>Look 05</span></div>
+      </div>
+      <div class="lookbook__item reveal" data-delay="100">
+        <div class="lookbook__img lb-6"></div>
+        <div class="lookbook__hover"><span>Look 06</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== СТАТИСТИКА ===== -->
+  <section class="stats section">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat-item reveal" data-delay="0">
+          <span class="stat-item__num" data-target="10000">0</span>
+          <span class="stat-item__suffix">+</span>
+          <p class="stat-item__label">клиентов по всей России</p>
+        </div>
+        <div class="stat-item reveal" data-delay="100">
+          <span class="stat-item__num" data-target="25000">0</span>
+          <span class="stat-item__suffix">+</span>
+          <p class="stat-item__label">выполненных заказов</p>
+        </div>
+        <div class="stat-item reveal" data-delay="200">
+          <span class="stat-item__num" data-target="150">0</span>
+          <span class="stat-item__suffix">+</span>
+          <p class="stat-item__label">моделей одежды</p>
+        </div>
+        <div class="stat-item reveal" data-delay="300">
+          <span class="stat-item__num" data-target="4">0</span>
+          <span class="stat-item__suffix">+</span>
+          <p class="stat-item__label">лет на рынке</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ОТЗЫВЫ ===== -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Отзывы</span>
+        <h2 class="section-title">Говорят клиенты</h2>
+        <p class="section-desc">Реальные отзывы с подтверждёнными покупками</p>
+      </div>
+
+      <div class="reviews-grid">
+
+        <div class="review-card reveal" data-delay="0">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">«Заказал худи MONTA ARCH в чёрном — качество просто разрывное. Ткань плотная, швы ровные, принт не облез после 10 стирок. Буду брать ещё.»</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar av-1">АК</div>
+            <div>
+              <strong>Андрей К.</strong>
+              <span>Москва · Проверенная покупка</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal" data-delay="100">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">«Наконец-то нашла бренд, который делает нормальный оверсайз для девушек. Не детские размеры с гигантской надписью, а реально крутая посадка. Взяла джоггеры и тее — всё супер.»</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar av-2">МР</div>
+            <div>
+              <strong>Марина Р.</strong>
+              <span>Санкт-Петербург · Проверенная покупка</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal" data-delay="200">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">«Куртка URBAN BLOCK — просто находка. Лёгкая, не продувается, выглядит дорого. Комплименты от незнакомых людей уже на второй день. Доставка пришла за сутки.»</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar av-3">ДС</div>
+            <div>
+              <strong>Дима С.</strong>
+              <span>Казань · Проверенная покупка</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal" data-delay="0">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">«Шоурум в Москве — огонь. Ребята помогли с выбором размера, дали примерить несколько вещей. Атмосфера как в концептуальном магазине, не как в обычном ТЦ.»</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar av-4">ВП</div>
+            <div>
+              <strong>Вася П.</strong>
+              <span>Москва · Проверенная покупка</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal" data-delay="100">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">«Брала кепку в подарок мужу — он в восторге. Говорит, что это лучшая кепка в его жизни. Фурнитура качественная, козырёк держит форму. Однозначно вернёмся за новой коллекцией.»</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar av-5">НВ</div>
+            <div>
+              <strong>Наталья В.</strong>
+              <span>Екатеринбург · Проверенная покупка</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal" data-delay="200">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">«Размерная сетка точная, всё совпало. Ношу M, взял M — сел идеально. Цвет на фото и в реальности один в один. Упаковка стильная, приятно открывать. MONTA — это уровень.»</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar av-6">ИА</div>
+            <div>
+              <strong>Игорь А.</strong>
+              <span>Новосибирск · Проверенная покупка</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq section" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Вопросы</span>
+        <h2 class="section-title">FAQ</h2>
+      </div>
+
+      <div class="faq__list">
+
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            <span>Как быстро придёт мой заказ?</span>
+            <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq__answer">
+            <p>По Москве и МО — 1–2 рабочих дня. По России — 2–5 рабочих дней в зависимости от региона. Все заказы отправляются в течение 24 часов после оплаты. Вы получите трек-номер для отслеживания на email или в Telegram.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            <span>Как подобрать размер?</span>
+            <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq__answer">
+            <p>На каждой карточке товара есть подробная таблица размеров с замерами в сантиметрах. Наши изделия крой оверсайз — рекомендуем брать ваш обычный размер. Если сомневаетесь — напишите нам в чат, поможем подобрать.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            <span>Могу ли я вернуть товар?</span>
+            <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq__answer">
+            <p>Да. У вас есть 30 дней на возврат с момента получения. Товар должен быть в оригинальной упаковке, без следов носки и с бирками. Обмен размера — бесплатно в течение 14 дней. Возврат денег — в течение 3–5 рабочих дней после получения товара на складе.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            <span>Какие способы оплаты доступны?</span>
+            <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq__answer">
+            <p>Принимаем банковские карты (Visa, Mastercard, МИР), СБП (Система быстрых платежей), оплату через Т-Банк и Сбербанк Онлайн, а также наличными при самовывозе из шоурума. Рассрочка 0% доступна при заказе от 10 000 ₽.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            <span>Есть ли программа лояльности?</span>
+            <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq__answer">
+            <p>Да! С каждой покупки вы получаете MONTA Points — 5% от суммы заказа. Баллы можно тратить на следующие покупки. При накоплении 500 баллов открывается статус MONTA Member с ранним доступом к дропам и скидкой 10%.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== КОНТАКТЫ ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Связь</span>
+        <h2 class="section-title">Контакты</h2>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <div class="contact__info-block">
+            <h3>Шоурум</h3>
+            <p>Москва, ул. Арбат, 24, подъезд 3<br/>Пн–Сб: 11:00 – 21:00<br/>Вс: 12:00 – 19:00</p>
+          </div>
+          <div class="contact__info-block">
+            <h3>Телефон</h3>
+            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+          </div>
+          <div class="contact__info-block">
+            <h3>Email</h3>
+            <a href="mailto:hello@monta-street.ru">hello@monta-street.ru</a>
+          </div>
+          <div class="contact__socials">
+            <a href="#" class="contact__social-link" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.869 4.326-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.829.941z"/></svg>
+            </a>
+            <a href="#" class="contact__social-link" aria-label="VK">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.391 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.862-.523-2.049-1.727-1.033-1.01-1.49-.9-1.745.525 0 0-.072.525-.21.63-.275.197-.644.197-.644.197s-.862.052-1.97-.722C9.568 14.618 8.59 12.9 8.59 12.9s-.287-.49-.287-.97V8.785c0-.263.21-.472.472-.472s.472.21.472.472V11.4c0 0 .315.945.945 1.575.63.63 1.26.945 1.26.945l.945-4.62c0-.315.21-.472.472-.472h1.26c.315 0 .472.21.472.472l-.063 1.26c0 0 .315-.945.945-1.26.63-.315 1.26-.315 1.575.315.315.63.315 1.26-.315 1.89-.63.63-1.26.945-1.26.945s-.472.63-.315 1.26c.158.63.945 1.26 1.26 1.575.945.945 1.575 1.26 1.575 1.26z"/></svg>
+            </a>
+            <a href="#" class="contact__social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Имя</label>
+              <input type="text" id="name" name="name" placeholder="Ваше имя" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="4" placeholder="Расскажите о вашем вопросе..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">
+            Отправить сообщение
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+          <div class="form-success" id="formSuccess" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            Сообщение отправлено! Мы ответим в течение 2 часов.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">MONTA</a>
+          <p class="footer__tagline">Не следуй трендам.<br/>Создавай их.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Telegram">TG</a>
+            <a href="#" aria-label="VK">VK</a>
+            <a href="#" aria-label="Instagram">IG</a>
+          </div>
+        </div>
+
+        <div class="footer__nav-group">
+          <h4>Магазин</h4>
+          <ul>
+            <li><a href="#collection">Коллекция</a></li>
+            <li><a href="#categories">Категории</a></li>
+            <li><a href="#lookbook">Лукбук</a></li>
+            <li><a href="#">Новинки</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__nav-group">
+          <h4>Информация</h4>
+          <ul>
+            <li><a href="#about">О бренде</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#">Размерная сетка</a></li>
+            <li><a href="#">Уход за изделиями</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__nav-group">
+          <h4>Поддержка</h4>
+          <ul>
+            <li><a href="#contact">Контакты</a></li>
+            <li><a href="#">Доставка</a></li>
+            <li><a href="#">Возврат</a></li>
+            <li><a href="#">Программа лояльности</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2025 MONTA STREETWEAR. Все права защищены.</p>
+        <div class="footer__legal">
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Публичная оферта</a>
+          <a href="#">Пользовательское соглашение</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Кнопка наверх -->
+  <button class="scroll-top" id="scrollTop" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
